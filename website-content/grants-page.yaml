@@ -1,0 +1,49 @@
+menu_label: Grants and Community Impact
+
+banner:
+  title: Grants and Community Impact
+  subtitle: ""
+
+introduction:
+  heading: Growing Curious Minds Through Nature-Based Education
+  text: |
+    Hickory Lane Explorers, Inc. is a Wisconsin-based 501(c)(3) nonprofit providing children with hands-on educational experiences through nature exploration, environmental science, creative projects, and Jewish learning.
+
+    Based in Mequon, Wisconsin, we serve approximately 15–20 children through a weekly after-school program from September through June.
+  photograph: /images/photographs/children-studying-together.jpg
+  photograph_description: Children and a teacher lean over a table with nature books and magnifying glasses.
+
+community_need:
+  heading: Meeting a Community Need
+  text: |
+    Our program helps address the need for accessible, meaningful after-school opportunities for children in our community. We provide more than a place to spend the afternoon: we offer an environment where diverse learning styles can thrive.
+
+    Through movement, hands-on exploration, creative problem-solving, and outdoor discovery, children who may not always flourish in traditional classroom settings have opportunities to participate, build confidence, and experience success.
+  photograph: /images/photographs/circle-lesson-with-tools.jpg
+  photograph_description: Children sit in a circle on the floor around a teacher who shows them tools.
+
+initiatives:
+  heading: Current Community Initiatives
+  projects:
+    - heading: Youth Garden Project
+      text: |
+        Our hope is that with the right support we can create an outdoor learning garden where children can study native Wisconsin plants, grow pollinator-friendly habitats, explore soil and water conservation, and participate in hands-on gardening.
+      photograph: /images/photographs/youth-garden-plan.png
+      photograph_description: "A plan of the garden beside the porch classroom: raised beds, herb beds, native plant beds, and containers."
+    - heading: Outdoor Environmental Education
+      text: |
+        With growing support we are looking to increase our current opportunities to study Wisconsin wildlife, habitats, seasonal changes, and local ecosystems through observation, fieldwork, and creative projects.
+      photograph: /images/photographs/measuring-outdoors.jpg
+      photograph_description: Children outdoors use a measuring tape and binoculars while a teacher holds up a ball on a stand.
+
+grant_funding:
+  heading: How Grant Funding Helps
+  text: |
+    Grant support allows us to expand educational opportunities and provide lasting resources for children, including:
+
+    - Outdoor learning tools and field equipment
+    - Native plants, seeds, and gardening supplies
+    - Raised garden beds and water conservation systems
+    - Materials for hands-on science and building projects
+  photograph: /images/photographs/porch-classroom.jpg
+  photograph_description: The porch classroom, with two long tables, folding chairs, and a whiteboard.

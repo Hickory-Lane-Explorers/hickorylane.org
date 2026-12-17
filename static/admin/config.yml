@@ -189,6 +189,36 @@ singletons:
           - { name: photograph, label: Photograph, hint: Leave empty to show the leaf picture., widget: image, required: false }
           - { name: biography, label: Biography, widget: richtext, required: false }
 
+  - name: grants-page
+    label: Grants and Community Impact page
+    file: website-content/grants-page.yaml
+    format: yaml
+    editor: { preview: false }
+    fields:
+      - { name: menu_label, label: Name in the menu, widget: string }
+      - { name: banner, label: Banner at the top, widget: object, fields: *banner_fields }
+      - name: introduction
+        label: Introduction
+        widget: object
+        fields: &text_beside_photograph_fields
+          - { name: heading, label: Heading, widget: string, required: false }
+          - { name: text, label: Text, widget: richtext, required: false }
+          - { name: photograph, label: Photograph, widget: image }
+          - { name: photograph_description, label: Photograph description, hint: One sentence for people who cannot see the photograph., widget: string, required: false }
+      - { name: community_need, label: Meeting a Community Need, widget: object, fields: *text_beside_photograph_fields }
+      - name: initiatives
+        label: Current Community Initiatives
+        widget: object
+        fields:
+          - { name: heading, label: Heading, widget: string, required: false }
+          - name: projects
+            label: Projects
+            widget: list
+            required: false
+            summary: "{{fields.heading}}"
+            fields: *text_beside_photograph_fields
+      - { name: grant_funding, label: How Grant Funding Helps, widget: object, fields: *text_beside_photograph_fields }
+
   - name: every-page
     label: Every page (banner photograph and footer)
     file: website-content/every-page.yaml

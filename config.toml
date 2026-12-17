@@ -5,4 +5,4 @@ compile_sass = true
 build_search_index = false
 
 [extra]
-menu_sections = ["_index.md", "our-organization/_index.md", "our-board/_index.md"]
+menu_sections = ["_index.md", "our-organization/_index.md", "our-board/_index.md", "grants-and-community-impact/_index.md"]

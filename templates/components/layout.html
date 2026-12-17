@@ -1,0 +1,9 @@
+{% component layout.text_beside_photograph(heading: string, markdown_text: string, photograph: string, photograph_description: string, photograph_first: bool = false) %}
+<section class="page-section text-beside-photograph{% if photograph_first %} text-beside-photograph--photograph-first{% endif %}">
+  <div class="text-beside-photograph__text">
+    <h2 class="heading heading--small">{{ heading }}</h2>
+    {{ <text.paragraphs markdown_text={markdown_text} /> }}
+  </div>
+  {{ <media.photograph path={photograph} description={photograph_description} maximum_width={1100} class="text-beside-photograph__photograph" /> }}
+</section>
+{% endcomponent layout.text_beside_photograph %}

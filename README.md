@@ -18,7 +18,7 @@ A static website made with [Zola](https://www.getzola.org/) 0.23 (Tera 2 templat
 | `static/images/icons/` | The icons, the portrait placeholder, and the favicon, all SVG |
 | `templates/` | `base.html`, one template for each page, `sections/` for page parts, `partials/` for header, banner, and footer, `components/` for shared Tera components |
 | `sass/` | Styles, one partial file for each area. Sizes are in `_tokens.scss`. Colors and fonts are in `website-content/appearance.yaml`, so editors can change them. |
-| `content/` | Three small files that connect a web address to a template and a content file |
+| `content/` | Four small files that connect a web address to a template and a content file |
 | `static/admin/` | The Sveltia CMS web editor: the page, and the settings in `config.yml` |
 
 ## Web editor setup

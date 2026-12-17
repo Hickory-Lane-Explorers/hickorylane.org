@@ -7,6 +7,7 @@ All words and pictures of the website are in this folder. You do not need to tou
 | `home-page.yaml` | The Home page |
 | `organization-page.yaml` | The Our Organization page |
 | `board-page.yaml` | The Our Board page |
+| `grants-page.yaml` | The Grants and Community Impact page |
 | `every-page.yaml` | The site name, the banner photograph, and the footer on all pages |
 | `appearance.yaml` | The colors and fonts of all pages |
 

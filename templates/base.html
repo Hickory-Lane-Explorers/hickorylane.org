@@ -15,8 +15,10 @@
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  {% include "partials/header.html" %}
-  {% include "partials/banner.html" %}
+  <div class="masthead">
+    {% include "partials/header.html" %}
+    {% include "partials/banner.html" %}
+  </div>
   <main id="main-content">
     {% block main %}{% endblock main %}
   </main>

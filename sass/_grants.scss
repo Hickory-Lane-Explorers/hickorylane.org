@@ -1,0 +1,23 @@
+.initiatives {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--column-gap);
+  align-items: start;
+}
+
+.initiatives__photograph {
+  width: 100%;
+  border-radius: var(--corner-radius);
+  box-shadow: var(--soft-shadow);
+}
+
+.initiatives__heading {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+@media (max-width: 48rem) {
+  .initiatives {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

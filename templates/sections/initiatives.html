@@ -1,0 +1,12 @@
+<section class="page-section">
+  <h2 class="heading">{{ page_content.initiatives.heading }}</h2>
+  <ul class="initiatives">
+    {% for project in page_content.initiatives.projects %}
+    <li class="initiatives__item">
+      {{ <media.photograph path={project.photograph} description={project.photograph_description} maximum_width={900} class="initiatives__photograph" /> }}
+      <h3 class="heading heading--small initiatives__heading">{{ project.heading }}</h3>
+      {{ <text.paragraphs markdown_text={project.text} /> }}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

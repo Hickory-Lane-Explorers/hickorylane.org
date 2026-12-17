@@ -5,6 +5,14 @@
   align-items: center;
 }
 
+.text-beside-photograph--photograph-first {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+.text-beside-photograph--photograph-first .text-beside-photograph__photograph {
+  order: -1;
+}
+
 .text-beside-photograph__photograph {
   width: 100%;
   border-radius: var(--corner-radius);
